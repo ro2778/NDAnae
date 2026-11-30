@@ -137,12 +137,7 @@
       "am": {
         "list": "CEPOD / CEPOD",
         "primary": "T. Western",
-        "support": [
-          {
-            "name": "L. Flain",
-            "grade": "ACCS Med"
-          }
-        ],
+        "support": [],
         "cancelled": false
       },
       "pm": {
@@ -152,10 +147,6 @@
           {
             "name": "E. Cope",
             "grade": "Fellow"
-          },
-          {
-            "name": "L. Flain",
-            "grade": "ACCS Med"
           }
         ],
         "cancelled": false
@@ -168,13 +159,23 @@
       "am": {
         "list": "Elsey / Colorectal",
         "primary": "C. Smith",
-        "support": [],
+        "support": [
+          {
+            "name": "L. Flain",
+            "grade": "ACCS Med"
+          }
+        ],
         "cancelled": false
       },
       "pm": {
         "list": "Elsey / Colorectal",
         "primary": "C. Smith",
-        "support": [],
+        "support": [
+          {
+            "name": "L. Flain",
+            "grade": "ACCS Med"
+          }
+        ],
         "cancelled": false
       }
     },
@@ -365,7 +366,7 @@
   },
   "date": "2026-11-30",
   "day": "Mon",
-  "scraped_at": "2026-11-30T10:26:13.008Z",
+  "scraped_at": "2026-11-30T16:35:32.168Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -457,7 +458,7 @@
         "ext": "3140",
         "type": "Elective Ortho",
         "am": {
-          "list": "Kenaan / Ortho",
+          "list": "Possible extra trauma list (original list cancelled) / Ortho",
           "primary": "N. Nath",
           "support": [
             {
@@ -468,7 +469,7 @@
           "cancelled": false
         },
         "pm": {
-          "list": "Keenan / Ortho",
+          "list": "Possible extra trauma list (original list cancelled) / Ortho",
           "primary": "N. Nath",
           "support": [
             {
@@ -487,6 +488,10 @@
           "list": "Trauma / Trauma",
           "primary": "J. Achenbach",
           "support": [
+            {
+              "name": "L. Flain",
+              "grade": "ACCS Med"
+            },
             {
               "name": "T. Johnson",
               "grade": "ST4"
@@ -597,14 +602,9 @@
         "type": "Day Case",
         "am": {
           "list": "Cove/Kale / Ortho",
-          "primary": "R. Conway",
-          "support": [
-            {
-              "name": "L. Flain",
-              "grade": "ACCS Med"
-            }
-          ],
-          "cancelled": false
+          "primary": "",
+          "support": [],
+          "cancelled": true
         },
         "pm": {
           "list": "Cove / Kale / Ortho",
@@ -709,8 +709,8 @@
     "support": {
       "esa135": {
         "label": "ESA Bleep 135",
-        "am": "T. Western T. Johnson",
-        "pm": "T. Western T. Johnson"
+        "am": "Kellermann M T. Western T. Johnson",
+        "pm": "Kellermann M T. Western T. Johnson"
       }
     },
     "activities": {
