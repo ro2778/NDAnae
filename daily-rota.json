@@ -122,10 +122,6 @@
           {
             "name": "L. Flain",
             "grade": "ACCS Med"
-          },
-          {
-            "name": "T. Johnson",
-            "grade": "ST4"
           }
         ],
         "cancelled": false
@@ -133,12 +129,7 @@
       "pm": {
         "list": "Trauma / Trauma",
         "primary": "J. Achenbach",
-        "support": [
-          {
-            "name": "T. Johnson",
-            "grade": "ST4"
-          }
-        ],
+        "support": [],
         "cancelled": false
       }
     },
@@ -340,8 +331,8 @@
   "support": {
     "esa135": {
       "label": "ESA Bleep 135",
-      "am": "Kellermann M T. Western T. Johnson",
-      "pm": "Kellermann M T. Western T. Johnson"
+      "am": "Kellermann M T. Western",
+      "pm": "Kellermann M T. Western"
     }
   },
   "activities": {
@@ -373,7 +364,7 @@
   },
   "date": "2026-12-01",
   "day": "Tue",
-  "scraped_at": "2026-12-01T06:32:30.262Z",
+  "scraped_at": "2026-12-01T08:52:15.139Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -582,13 +573,13 @@
         "type": "Day Case",
         "am": {
           "list": "Boynton RA List / Comm Dental",
-          "primary": "D. Sanders, C. Cheesman",
+          "primary": "C. Cheesman, D. Sanders",
           "support": [],
           "cancelled": false
         },
         "pm": {
           "list": "Boynton RA List / Comm Dental",
-          "primary": "D. Sanders, C. Cheesman",
+          "primary": "C. Cheesman, D. Sanders",
           "support": [
             {
               "name": "F. Francis",
