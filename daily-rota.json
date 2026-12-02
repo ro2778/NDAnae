@@ -1,7 +1,7 @@
 {
   "available_consultants": {
     "am": "S. Hebard",
-    "pm": "N. Nath S. Hebard"
+    "pm": "S. Hebard N. Nath"
   },
   "on_call": {
     "300": {
@@ -138,7 +138,7 @@
       "type": "CEPOD",
       "am": {
         "list": "Ong / Urology",
-        "primary": "M. Casemore, K. Tipping",
+        "primary": "K. Tipping, M. Casemore",
         "support": [
           {
             "name": "Y. Johnson",
@@ -149,7 +149,7 @@
       },
       "pm": {
         "list": "Ong / Urology",
-        "primary": "K. Tipping, M. Casemore",
+        "primary": "M. Casemore, K. Tipping",
         "support": [
           {
             "name": "Y. Johnson",
@@ -358,7 +358,7 @@
     },
     "preop": {
       "label": "Pre-op Clinic",
-      "am": "N. Hollister, C. Cheesman",
+      "am": "C. Cheesman, N. Hollister",
       "pm": "N. Hollister"
     },
     "obs_preop": {
@@ -379,7 +379,7 @@
   },
   "date": "2026-12-02",
   "day": "Wed",
-  "scraped_at": "2026-12-02T15:30:40.445Z",
+  "scraped_at": "2026-12-02T23:14:56.621Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -389,10 +389,10 @@
       "300": {
         "label": "Anaesthetics On Call",
         "bleep": "300",
-        "am": "C. Smith",
-        "pm": "C. Smith",
-        "eve": "C. Smith",
-        "night": "C. Smith"
+        "am": "B. Vidanapathirana",
+        "pm": "B. Vidanapathirana",
+        "eve": "J. Preece",
+        "night": "J. Preece"
       },
       "504": {
         "label": "ITU Resident",
@@ -471,25 +471,15 @@
         "type": "Elective Ortho",
         "am": {
           "list": "Potential Extra Trauma? / Trauma",
-          "primary": "B. Vidanapathirana",
-          "support": [
-            {
-              "name": "M. Cannings",
-              "grade": "ACCS Anaes"
-            }
-          ],
-          "cancelled": false
+          "primary": "",
+          "support": [],
+          "cancelled": true
         },
         "pm": {
           "list": "Potential Extra Trauma / Trauma",
-          "primary": "B. Vidanapathirana",
-          "support": [
-            {
-              "name": "M. Cannings",
-              "grade": "ACCS Anaes"
-            }
-          ],
-          "cancelled": false
+          "primary": "",
+          "support": [],
+          "cancelled": true
         }
       },
       "th2": {
@@ -678,7 +668,12 @@
         "am": {
           "list": "Riley GA list / Ophth GA",
           "primary": "J. Achenbach",
-          "support": [],
+          "support": [
+            {
+              "name": "M. Cannings",
+              "grade": "ACCS Anaes"
+            }
+          ],
           "cancelled": false
         },
         "pm": {
