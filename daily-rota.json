@@ -372,10 +372,10 @@
   },
   "date": "2026-12-03",
   "day": "Thu",
-  "scraped_at": "2026-12-03T14:05:35.655Z",
+  "scraped_at": "2026-12-03T17:55:33.550Z",
   "tomorrow": {
     "available_consultants": {
-      "am": "—",
+      "am": "Z. Ungvari",
       "pm": "—"
     },
     "on_call": {
@@ -467,7 +467,12 @@
         "am": {
           "list": "Van Heerden / Kale / Ortho",
           "primary": "Hockridge J",
-          "support": [],
+          "support": [
+            {
+              "name": "T. Johnson",
+              "grade": "ST4"
+            }
+          ],
           "cancelled": false
         },
         "pm": {
@@ -591,14 +596,9 @@
         "type": "Day Case",
         "am": {
           "list": "Patel / Comm Dental",
-          "primary": "Z. Ungvari",
-          "support": [
-            {
-              "name": "T. Johnson",
-              "grade": "ST4"
-            }
-          ],
-          "cancelled": false
+          "primary": "",
+          "support": [],
+          "cancelled": true
         },
         "pm": {
           "list": "Banks / Breast",
@@ -698,7 +698,7 @@
     "support": {
       "esa135": {
         "label": "ESA Bleep 135",
-        "am": "J. Powell T. Johnson",
+        "am": "J. Powell Z. Ungvari",
         "pm": "T. Johnson"
       }
     },
