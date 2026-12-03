@@ -372,7 +372,7 @@
   },
   "date": "2026-12-03",
   "day": "Thu",
-  "scraped_at": "2026-12-03T09:47:16.925Z",
+  "scraped_at": "2026-12-03T14:05:35.655Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -465,25 +465,15 @@
         "ext": "3140",
         "type": "Elective Ortho",
         "am": {
-          "list": "Van-Heerden / Ortho",
+          "list": "Van Heerden / Kale / Ortho",
           "primary": "Hockridge J",
-          "support": [
-            {
-              "name": "M. Cannings",
-              "grade": "ACCS Anaes"
-            }
-          ],
+          "support": [],
           "cancelled": false
         },
         "pm": {
-          "list": "Van-Heerden / Ortho",
+          "list": "Potential Extra Trauma? / Ortho",
           "primary": "Hockridge J",
-          "support": [
-            {
-              "name": "M. Cannings",
-              "grade": "ACCS Anaes"
-            }
-          ],
+          "support": [],
           "cancelled": false
         }
       },
@@ -521,13 +511,23 @@
         "am": {
           "list": "CEPOD / CEPOD",
           "primary": "A. Edmonds",
-          "support": [],
+          "support": [
+            {
+              "name": "M. Cannings",
+              "grade": "ACCS Anaes"
+            }
+          ],
           "cancelled": false
         },
         "pm": {
           "list": "CEPOD / CEPOD",
           "primary": "A. Edmonds",
-          "support": [],
+          "support": [
+            {
+              "name": "M. Cannings",
+              "grade": "ACCS Anaes"
+            }
+          ],
           "cancelled": false
         }
       },
