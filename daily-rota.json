@@ -89,24 +89,7 @@
       "type": "Elective Ortho",
       "am": {
         "list": "Potential Extra Trauma? / Trauma",
-        "primary": "",
-        "support": [],
-        "cancelled": true
-      },
-      "pm": {
-        "list": "Potential Extra Trauma / Trauma",
-        "primary": "",
-        "support": [],
-        "cancelled": true
-      }
-    },
-    "th2": {
-      "label": "Theatre 2",
-      "ext": "3141",
-      "type": "Trauma",
-      "am": {
-        "list": "Trauma / Trauma",
-        "primary": "A. Walder",
+        "primary": "K. Tipping",
         "support": [
           {
             "name": "T. Johnson",
@@ -116,14 +99,31 @@
         "cancelled": false
       },
       "pm": {
-        "list": "Trauma / Trauma",
-        "primary": "A. Walder",
+        "list": "Potential Extra Trauma / Trauma",
+        "primary": "",
         "support": [
           {
             "name": "T. Johnson",
             "grade": "ST4"
           }
         ],
+        "cancelled": false
+      }
+    },
+    "th2": {
+      "label": "Theatre 2",
+      "ext": "3141",
+      "type": "Trauma",
+      "am": {
+        "list": "Trauma / Trauma",
+        "primary": "A. Walder",
+        "support": [],
+        "cancelled": false
+      },
+      "pm": {
+        "list": "Trauma / Trauma",
+        "primary": "A. Walder",
+        "support": [],
         "cancelled": false
       }
     },
@@ -372,7 +372,7 @@
   },
   "date": "2026-12-03",
   "day": "Thu",
-  "scraped_at": "2026-12-03T04:36:23.541Z",
+  "scraped_at": "2026-12-03T08:38:49.090Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
