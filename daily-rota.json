@@ -194,7 +194,7 @@
       "type": "Day Case",
       "am": {
         "list": "Al-Abbasi / EGS",
-        "primary": "B. Bartos",
+        "primary": "B. Bartos, J. Powell",
         "support": [
           {
             "name": "T. Hussain",
@@ -356,7 +356,7 @@
   },
   "date": "2026-12-04",
   "day": "Fri",
-  "scraped_at": "2026-12-04T05:44:20.076Z",
+  "scraped_at": "2026-12-04T15:38:42.617Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
