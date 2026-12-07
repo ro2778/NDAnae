@@ -371,11 +371,11 @@
   },
   "date": "2026-12-07",
   "day": "Mon",
-  "scraped_at": "2026-12-07T10:24:44.245Z",
+  "scraped_at": "2026-12-07T16:41:31.084Z",
   "tomorrow": {
     "available_consultants": {
-      "am": "Z. Ozfirat",
-      "pm": "Hockridge J N. Hollister"
+      "am": "J. Preece Z. Ozfirat",
+      "pm": "N. Hollister J. Preece Hockridge J"
     },
     "on_call": {
       "300": {
@@ -533,25 +533,15 @@
         "ext": "3167",
         "type": "General/CEPOD",
         "am": {
-          "list": "Sanders / UGI",
-          "primary": "J. Preece",
-          "support": [
-            {
-              "name": "D. Green",
-              "grade": "FY2"
-            }
-          ],
+          "list": "Extra CEPOD / CEPOD",
+          "primary": "B. Ittzes",
+          "support": [],
           "cancelled": false
         },
         "pm": {
-          "list": "Sanders / UGI",
-          "primary": "J. Preece",
-          "support": [
-            {
-              "name": "D. Green",
-              "grade": "FY2"
-            }
-          ],
+          "list": "Extra CEPOD / UGI",
+          "primary": "B. Ittzes",
+          "support": [],
           "cancelled": false
         }
       },
@@ -578,15 +568,15 @@
         "type": "Day Case",
         "am": {
           "list": "Roberton / Ortho",
-          "primary": "B. Ittzes",
+          "primary": "",
           "support": [],
-          "cancelled": false
+          "cancelled": true
         },
         "pm": {
           "list": "Roberton / Ortho",
-          "primary": "B. Ittzes",
+          "primary": "",
           "support": [],
-          "cancelled": false
+          "cancelled": true
         }
       },
       "th7": {
@@ -647,7 +637,12 @@
         "am": {
           "list": "Possible ACS List / Endoscopy",
           "primary": "N. Hollister",
-          "support": [],
+          "support": [
+            {
+              "name": "D. Green",
+              "grade": "FY2"
+            }
+          ],
           "cancelled": false
         },
         "pm": {
