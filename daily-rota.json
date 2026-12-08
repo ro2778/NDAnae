@@ -337,7 +337,7 @@
   },
   "date": "2026-12-08",
   "day": "Tue",
-  "scraped_at": "2026-12-08T12:16:31.511Z",
+  "scraped_at": "2026-12-08T16:14:06.758Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -436,7 +436,7 @@
         },
         "pm": {
           "list": "Roberton/Griffiths-Jones / Ortho",
-          "primary": "W. Gaunt, C. Cheesman",
+          "primary": "C. Cheesman, W. Gaunt",
           "support": [],
           "cancelled": false
         }
@@ -528,7 +528,7 @@
         "type": "Day Case",
         "am": {
           "list": "Edmond / ENT",
-          "primary": "S.Rowe, D. Sanders",
+          "primary": "D. Sanders, S.Rowe",
           "support": [
             {
               "name": "A. Edmonds",
