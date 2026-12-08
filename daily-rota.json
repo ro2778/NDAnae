@@ -1,7 +1,7 @@
 {
   "available_consultants": {
-    "am": "J. Preece Z. Ozfirat",
-    "pm": "N. Hollister J. Preece Hockridge J"
+    "am": "Z. Ozfirat J. Preece",
+    "pm": "J. Preece Hockridge J"
   },
   "on_call": {
     "300": {
@@ -167,7 +167,12 @@
       "pm": {
         "list": "Extra CEPOD / UGI",
         "primary": "B. Ittzes",
-        "support": [],
+        "support": [
+          {
+            "name": "D. Green",
+            "grade": "FY2"
+          }
+        ],
         "cancelled": false
       }
     },
@@ -332,7 +337,7 @@
   },
   "date": "2026-12-08",
   "day": "Tue",
-  "scraped_at": "2026-12-08T06:22:47.274Z",
+  "scraped_at": "2026-12-08T12:16:31.511Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -425,7 +430,7 @@
         "type": "Elective Ortho",
         "am": {
           "list": "Roberton/Griffiths-Jones / Ortho",
-          "primary": "C. Cheesman, W. Gaunt",
+          "primary": "W. Gaunt, C. Cheesman",
           "support": [],
           "cancelled": false
         },
