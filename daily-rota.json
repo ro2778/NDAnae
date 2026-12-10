@@ -323,10 +323,6 @@
         "name": "Khafaja A IMT"
       },
       {
-        "name": "A. Khalid",
-        "grade": "ACCS Med"
-      },
-      {
         "name": "A. Murphy",
         "grade": "FY1"
       }
@@ -368,11 +364,11 @@
   },
   "date": "2026-12-10",
   "day": "Thu",
-  "scraped_at": "2026-12-10T08:06:18.623Z",
+  "scraped_at": "2026-12-10T15:53:23.780Z",
   "tomorrow": {
     "available_consultants": {
-      "am": "J. Powell R. O'Byrne",
-      "pm": "R. O'Byrne"
+      "am": "J. Powell",
+      "pm": "—"
     },
     "on_call": {
       "300": {
@@ -557,8 +553,8 @@
         "ext": "3247",
         "type": "Day Case",
         "am": {
-          "list": "Arunagiri / EGS",
-          "primary": "C. Don",
+          "list": "Patel / Comm Dental",
+          "primary": "Z. Ungvari",
           "support": [
             {
               "name": "T. Johnson",
@@ -568,7 +564,7 @@
           "cancelled": false
         },
         "pm": {
-          "list": "Patel Paeds / MaxFax",
+          "list": "Patel Paeds / Comm Dental",
           "primary": "C. Don",
           "support": [
             {
@@ -584,14 +580,9 @@
         "ext": "2488",
         "type": "Day Case",
         "am": {
-          "list": "Patel / Comm Dental",
-          "primary": "Z. Ungvari",
-          "support": [
-            {
-              "name": "Kellermann",
-              "grade": "M CT1"
-            }
-          ],
+          "list": "Arunagiri / EGS",
+          "primary": "R. O'Byrne, C. Don",
+          "support": [],
           "cancelled": false
         },
         "pm": {
@@ -657,13 +648,8 @@
         },
         "pm": {
           "list": "DCCV / Cardioversions",
-          "primary": "J. Powell",
-          "support": [
-            {
-              "name": "Kellermann",
-              "grade": "M CT1"
-            }
-          ],
+          "primary": "J. Powell, R. O'Byrne",
+          "support": [],
           "cancelled": false
         }
       },
