@@ -357,7 +357,7 @@
   },
   "date": "2026-12-11",
   "day": "Fri",
-  "scraped_at": "2026-12-11T09:36:39.863Z",
+  "scraped_at": "2026-12-11T17:00:00.849Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -448,13 +448,13 @@
         "ext": "3140",
         "type": "Elective Ortho",
         "am": {
-          "list": "Brunton GLANSO / Ortho",
+          "list": "Keenan GLANSO / Ortho",
           "primary": "C. Don [Glanso]",
           "support": [],
           "cancelled": false
         },
         "pm": {
-          "list": "Brunton GLANSO / Ortho",
+          "list": "Keenan GLANSO / Ortho",
           "primary": "C. Don [Glanso]",
           "support": [],
           "cancelled": false
