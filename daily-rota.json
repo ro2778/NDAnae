@@ -1,27 +1,27 @@
 {
   "available_consultants": {
-    "am": "J. Powell",
+    "am": "—",
     "pm": "—"
   },
   "on_call": {
     "300": {
       "label": "Anaesthetics On Call",
       "bleep": "300",
-      "am": "C. Smith",
-      "pm": "C. Smith",
-      "eve": "C. Smith",
-      "night": "C. Smith"
+      "am": "B. Vidanapathirana",
+      "pm": "B. Vidanapathirana",
+      "eve": "B. Vidanapathirana",
+      "night": "B. Vidanapathirana"
     },
     "504": {
       "label": "ITU Resident",
       "bleep": "504",
       "am": {
-        "name": "S. Carter",
-        "grade": "Speciality"
+        "name": "L. Flain",
+        "grade": "ACCS Med"
       },
       "pm": {
-        "name": "S. Carter",
-        "grade": "Speciality"
+        "name": "L. Flain",
+        "grade": "ACCS Med"
       },
       "eve": {
         "name": "L. Flain",
@@ -56,16 +56,16 @@
       "label": "Maternity Rota",
       "bleep": "822",
       "am": {
-        "name": "",
-        "role": ""
+        "name": "R. O'Byrne",
+        "role": "LD"
       },
       "pm": {
-        "name": "",
-        "role": ""
+        "name": "R. O'Byrne",
+        "role": "LD"
       },
       "eve": {
-        "name": "",
-        "role": ""
+        "name": "R. O'Byrne",
+        "role": "LD"
       },
       "night": {
         "name": "E. Cope",
@@ -76,10 +76,10 @@
     "itu_consultant": {
       "label": "ITU Consultant On Call",
       "bleep": "505",
-      "am": "K. Tipping",
-      "pm": "K. Tipping",
-      "eve": "K. Tipping",
-      "night": "K. Tipping"
+      "am": "B. Ittzes",
+      "pm": "B. Ittzes",
+      "eve": "B. Ittzes",
+      "night": "B. Ittzes"
     }
   },
   "theatres": {
@@ -88,25 +88,15 @@
       "ext": "3140",
       "type": "Elective Ortho",
       "am": {
-        "list": "Steinlechner / Upper Limb Ortho",
-        "primary": "Hockridge J",
-        "support": [
-          {
-            "name": "M. Cannings",
-            "grade": "ACCS Anaes"
-          }
-        ],
+        "list": "Keenan GLANSO / Ortho",
+        "primary": "C. Don [Glanso]",
+        "support": [],
         "cancelled": false
       },
       "pm": {
-        "list": "Steinlechner / Upper Limb Ortho",
-        "primary": "Hockridge J",
-        "support": [
-          {
-            "name": "M. Cannings",
-            "grade": "ACCS Anaes"
-          }
-        ],
+        "list": "Keenan GLANSO / Ortho",
+        "primary": "C. Don [Glanso]",
+        "support": [],
         "cancelled": false
       }
     },
@@ -115,25 +105,15 @@
       "ext": "3141",
       "type": "Trauma",
       "am": {
-        "list": "Trauma / Trauma",
-        "primary": "D. Beard",
-        "support": [
-          {
-            "name": "S. Coates",
-            "grade": "ACCS Anaes"
-          }
-        ],
+        "list": "",
+        "primary": "",
+        "support": [],
         "cancelled": false
       },
       "pm": {
-        "list": "Trauma / Trauma",
-        "primary": "D. Beard",
-        "support": [
-          {
-            "name": "S. Coates",
-            "grade": "ACCS Anaes"
-          }
-        ],
+        "list": "",
+        "primary": "",
+        "support": [],
         "cancelled": false
       }
     },
@@ -144,13 +124,23 @@
       "am": {
         "list": "CEPOD / CEPOD",
         "primary": "R. Johnson",
-        "support": [],
+        "support": [
+          {
+            "name": "O. Kirby",
+            "grade": "CT2"
+          }
+        ],
         "cancelled": false
       },
       "pm": {
         "list": "CEPOD / CEPOD",
         "primary": "R. Johnson",
-        "support": [],
+        "support": [
+          {
+            "name": "O. Kirby",
+            "grade": "CT2"
+          }
+        ],
         "cancelled": false
       }
     },
@@ -159,25 +149,15 @@
       "ext": "3167",
       "type": "General/CEPOD",
       "am": {
-        "list": "Bunting / UGI",
-        "primary": "J. Da-Fonseca",
-        "support": [
-          {
-            "name": "D. Green",
-            "grade": "FY2"
-          }
-        ],
+        "list": "Al-Alabbasi GLANSO / UGI",
+        "primary": "J. Achenbach [Glanso]",
+        "support": [],
         "cancelled": false
       },
       "pm": {
-        "list": "Bunting / UGI",
-        "primary": "J. Da-Fonseca",
-        "support": [
-          {
-            "name": "D. Green",
-            "grade": "FY2"
-          }
-        ],
+        "list": "Al-Alabbasi GLANSO / UGI",
+        "primary": "J. Achenbach [Glanso]",
+        "support": [],
         "cancelled": false
       }
     },
@@ -186,25 +166,15 @@
       "ext": "3247",
       "type": "Day Case",
       "am": {
-        "list": "Patel / Comm Dental",
-        "primary": "Z. Ungvari",
-        "support": [
-          {
-            "name": "T. Johnson",
-            "grade": "ST4"
-          }
-        ],
+        "list": "",
+        "primary": "",
+        "support": [],
         "cancelled": false
       },
       "pm": {
-        "list": "Patel Paeds / Comm Dental",
-        "primary": "C. Don",
-        "support": [
-          {
-            "name": "T. Johnson",
-            "grade": "ST4"
-          }
-        ],
+        "list": "",
+        "primary": "",
+        "support": [],
         "cancelled": false
       }
     },
@@ -213,14 +183,14 @@
       "ext": "2488",
       "type": "Day Case",
       "am": {
-        "list": "Arunagiri / EGS",
-        "primary": "R. O'Byrne, C. Don",
+        "list": "",
+        "primary": "",
         "support": [],
         "cancelled": false
       },
       "pm": {
-        "list": "Wafai / Ortho",
-        "primary": "M. Paul",
+        "list": "",
+        "primary": "",
         "support": [],
         "cancelled": false
       }
@@ -230,25 +200,15 @@
       "ext": "3709",
       "type": "Gynae/Breast",
       "am": {
-        "list": "May / Gynae",
-        "primary": "J. Preece",
-        "support": [
-          {
-            "name": "Y. Johnson",
-            "grade": "ACCS Anaes"
-          }
-        ],
+        "list": "",
+        "primary": "",
+        "support": [],
         "cancelled": false
       },
       "pm": {
-        "list": "Arunagiri / EGS",
-        "primary": "J. Preece",
-        "support": [
-          {
-            "name": "Y. Johnson",
-            "grade": "ACCS Anaes"
-          }
-        ],
+        "list": "",
+        "primary": "",
+        "support": [],
         "cancelled": false
       }
     },
@@ -257,16 +217,16 @@
       "ext": "3868",
       "type": "Obstetrics",
       "am": {
-        "list": "Obstetrics / Obstetrics",
+        "list": "",
         "primary": "",
         "support": [],
-        "cancelled": true
+        "cancelled": false
       },
       "pm": {
-        "list": "Obstetrics / Obstetrics",
+        "list": "",
         "primary": "",
         "support": [],
-        "cancelled": true
+        "cancelled": false
       }
     },
     "th9": {
@@ -280,8 +240,8 @@
         "cancelled": false
       },
       "pm": {
-        "list": "DCCV / Cardioversions",
-        "primary": "J. Powell, R. O'Byrne",
+        "list": "",
+        "primary": "",
         "support": [],
         "cancelled": false
       }
@@ -307,25 +267,13 @@
   "itu_day": {
     "label": "ITU Day Staff",
     "ext": "2707",
-    "day": [
-      {
-        "name": "Khafaja A IMT"
-      },
-      {
-        "name": "A. Khalid",
-        "grade": "ACCS Med"
-      },
-      {
-        "name": "A. Murphy",
-        "grade": "FY1"
-      }
-    ]
+    "day": []
   },
   "support": {
     "esa135": {
       "label": "ESA Bleep 135",
-      "am": "J. Powell R. O'Byrne",
-      "pm": "R. O'Byrne"
+      "am": "—",
+      "pm": "—"
     }
   },
   "activities": {
@@ -336,7 +284,7 @@
     },
     "preop": {
       "label": "Pre-op Clinic",
-      "am": "C. Cheesman",
+      "am": "—",
       "pm": "—"
     },
     "obs_preop": {
@@ -355,9 +303,9 @@
       "pm": "—"
     }
   },
-  "date": "2026-12-11",
-  "day": "Fri",
-  "scraped_at": "2026-12-11T21:43:32.088Z",
+  "date": "2026-12-12",
+  "day": "Sat",
+  "scraped_at": "2026-12-12T00:07:44.196Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -367,10 +315,10 @@
       "300": {
         "label": "Anaesthetics On Call",
         "bleep": "300",
-        "am": "B. Vidanapathirana",
-        "pm": "B. Vidanapathirana",
-        "eve": "B. Vidanapathirana",
-        "night": "B. Vidanapathirana"
+        "am": "R. Conway",
+        "pm": "R. Conway",
+        "eve": "R. Conway",
+        "night": "R. Conway"
       },
       "504": {
         "label": "ITU Resident",
@@ -436,10 +384,10 @@
       "itu_consultant": {
         "label": "ITU Consultant On Call",
         "bleep": "505",
-        "am": "B. Ittzes",
-        "pm": "B. Ittzes",
-        "eve": "B. Ittzes",
-        "night": "B. Ittzes"
+        "am": "K. Tipping",
+        "pm": "K. Tipping",
+        "eve": "K. Tipping",
+        "night": "K. Tipping"
       }
     },
     "theatres": {
@@ -448,14 +396,14 @@
         "ext": "3140",
         "type": "Elective Ortho",
         "am": {
-          "list": "Keenan GLANSO / Ortho",
-          "primary": "C. Don [Glanso]",
+          "list": "Brunton GLANSO / Ortho",
+          "primary": "J. Achenbach [Glanso]",
           "support": [],
           "cancelled": false
         },
         "pm": {
-          "list": "Keenan GLANSO / Ortho",
-          "primary": "C. Don [Glanso]",
+          "list": "Brunton GLANSO / Ortho",
+          "primary": "J. Achenbach [Glanso]",
           "support": [],
           "cancelled": false
         }
@@ -482,25 +430,15 @@
         "ext": "3142",
         "type": "CEPOD",
         "am": {
-          "list": "CEPOD / CEPOD",
-          "primary": "R. Johnson",
-          "support": [
-            {
-              "name": "O. Kirby",
-              "grade": "CT2"
-            }
-          ],
+          "list": "",
+          "primary": "",
+          "support": [],
           "cancelled": false
         },
         "pm": {
-          "list": "CEPOD / CEPOD",
-          "primary": "R. Johnson",
-          "support": [
-            {
-              "name": "O. Kirby",
-              "grade": "CT2"
-            }
-          ],
+          "list": "",
+          "primary": "",
+          "support": [],
           "cancelled": false
         }
       },
@@ -509,15 +447,25 @@
         "ext": "3167",
         "type": "General/CEPOD",
         "am": {
-          "list": "Al-Alabbasi GLANSO / UGI",
-          "primary": "J. Achenbach [Glanso]",
-          "support": [],
+          "list": "CEPOD / CEPOD",
+          "primary": "R. Johnson",
+          "support": [
+            {
+              "name": "O. Kirby",
+              "grade": "CT2"
+            }
+          ],
           "cancelled": false
         },
         "pm": {
-          "list": "Al-Alabbasi GLANSO / UGI",
-          "primary": "J. Achenbach [Glanso]",
-          "support": [],
+          "list": "CEPOD / CEPOD",
+          "primary": "R. Johnson",
+          "support": [
+            {
+              "name": "O. Kirby",
+              "grade": "CT2"
+            }
+          ],
           "cancelled": false
         }
       },
@@ -663,7 +611,7 @@
         "pm": "—"
       }
     },
-    "date": "2026-12-12",
-    "day": "Sat"
+    "date": "2026-12-13",
+    "day": "Sun"
   }
 }
