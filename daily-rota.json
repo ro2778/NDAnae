@@ -1,6 +1,6 @@
 {
   "available_consultants": {
-    "am": "J. Achenbach",
+    "am": "—",
     "pm": "N. Hollister"
   },
   "on_call": {
@@ -76,7 +76,7 @@
     "itu_consultant": {
       "label": "ITU Consultant On Call",
       "bleep": "505",
-      "am": "W. Gaunt",
+      "am": "J. Achenbach ITU AMW. Gaunt",
       "pm": "J. Achenbach",
       "eve": "J. Achenbach",
       "night": "J. Achenbach"
@@ -292,7 +292,7 @@
       "type": "Endoscopy",
       "am": {
         "list": "ACS Endoscopy / Endoscopy",
-        "primary": "N. Hollister, K. Pyatt",
+        "primary": "K. Pyatt, N. Hollister",
         "support": [],
         "cancelled": false
       },
@@ -324,7 +324,7 @@
   "support": {
     "esa135": {
       "label": "ESA Bleep 135",
-      "am": "J. Achenbach K. Pyatt T. Mitchell A. Edmonds",
+      "am": "K. Pyatt T. Mitchell A. Edmonds",
       "pm": "D. Sanders K. Pyatt A. Edmonds"
     }
   },
@@ -357,7 +357,7 @@
   },
   "date": "2026-12-15",
   "day": "Tue",
-  "scraped_at": "2026-12-15T04:27:17.706Z",
+  "scraped_at": "2026-12-15T09:06:37.661Z",
   "tomorrow": {
     "available_consultants": {
       "am": "N. Hollister",
@@ -543,7 +543,7 @@
         },
         "pm": {
           "list": "Parth Patel RA List / Comm Dental",
-          "primary": "B. Vidanapathirana, K. Pyatt",
+          "primary": "K. Pyatt, B. Vidanapathirana",
           "support": [],
           "cancelled": false
         }
