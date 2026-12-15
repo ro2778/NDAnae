@@ -76,7 +76,7 @@
     "itu_consultant": {
       "label": "ITU Consultant On Call",
       "bleep": "505",
-      "am": "J. Achenbach ITU AMW. Gaunt",
+      "am": "W. Gaunt ITU AMJ. Achenbach",
       "pm": "J. Achenbach",
       "eve": "J. Achenbach",
       "night": "J. Achenbach"
@@ -225,7 +225,7 @@
       },
       "pm": {
         "list": "Kale / Ortho",
-        "primary": "T. Cobby, K. Pyatt",
+        "primary": "K. Pyatt, T. Cobby",
         "support": [],
         "cancelled": false
       }
@@ -357,7 +357,7 @@
   },
   "date": "2026-12-15",
   "day": "Tue",
-  "scraped_at": "2026-12-15T12:29:36.028Z",
+  "scraped_at": "2026-12-15T14:38:10.847Z",
   "tomorrow": {
     "available_consultants": {
       "am": "N. Hollister",
@@ -396,12 +396,12 @@
         "label": "Emergency Rota",
         "bleep": "508",
         "am": {
-          "name": "",
-          "role": ""
+          "name": "R. O'Byrne",
+          "role": "LD"
         },
         "pm": {
-          "name": "",
-          "role": ""
+          "name": "R. O'Byrne",
+          "role": "LD"
         },
         "eve": {
           "name": "R. O'Byrne",
@@ -493,22 +493,22 @@
         "type": "CEPOD",
         "am": {
           "list": "CEPOD / CEPOD",
-          "primary": "",
+          "primary": "R. O'Byrne",
           "support": [
             {
-              "name": "T. Hussain",
-              "grade": "ACCS Med"
+              "name": "A. Edmonds",
+              "grade": "Fellow"
             }
           ],
           "cancelled": false
         },
         "pm": {
           "list": "CEPOD / CEPOD",
-          "primary": "",
+          "primary": "R. O'Byrne",
           "support": [
             {
-              "name": "T. Hussain",
-              "grade": "ACCS Med"
+              "name": "A. Edmonds",
+              "grade": "Fellow"
             }
           ],
           "cancelled": false
@@ -520,13 +520,13 @@
         "type": "General/CEPOD",
         "am": {
           "list": "Pansell / Colorectal",
-          "primary": "R. O'Byrne, T. Johnson",
+          "primary": "T. Johnson",
           "support": [],
           "cancelled": false
         },
         "pm": {
           "list": "Pansell / Colorectal",
-          "primary": "R. O'Byrne, T. Johnson",
+          "primary": "T. Johnson",
           "support": [],
           "cancelled": false
         }
@@ -537,14 +537,24 @@
         "type": "Day Case",
         "am": {
           "list": "Parth Patel RA List / Comm Dental",
-          "primary": "K. Pyatt, B. Vidanapathirana",
-          "support": [],
+          "primary": "K. Pyatt",
+          "support": [
+            {
+              "name": "T. Hussain",
+              "grade": "ACCS Med"
+            }
+          ],
           "cancelled": false
         },
         "pm": {
           "list": "Parth Patel RA List / Comm Dental",
-          "primary": "K. Pyatt, B. Vidanapathirana",
-          "support": [],
+          "primary": "K. Pyatt",
+          "support": [
+            {
+              "name": "T. Hussain",
+              "grade": "ACCS Med"
+            }
+          ],
           "cancelled": false
         }
       },
@@ -554,7 +564,7 @@
         "type": "Day Case",
         "am": {
           "list": "Jagodzinski / Parkes / Upper Limb Ortho",
-          "primary": "B. Bartos",
+          "primary": "B. Vidanapathirana",
           "support": [
             {
               "name": "M. Cannings",
@@ -565,7 +575,7 @@
         },
         "pm": {
           "list": "Jagodzinski / Parkes / Upper Limb Ortho",
-          "primary": "B. Bartos",
+          "primary": "B. Vidanapathirana",
           "support": [
             {
               "name": "M. Cannings",
@@ -584,10 +594,6 @@
           "primary": "Z. Ungvari",
           "support": [
             {
-              "name": "A. Edmonds",
-              "grade": "Fellow"
-            },
-            {
               "name": "D. Green",
               "grade": "FY2"
             }
@@ -598,10 +604,6 @@
           "list": "Conway / Breast",
           "primary": "Z. Ungvari",
           "support": [
-            {
-              "name": "A. Edmonds",
-              "grade": "Fellow"
-            },
             {
               "name": "D. Green",
               "grade": "FY2"
@@ -674,8 +676,8 @@
     "support": {
       "esa135": {
         "label": "ESA Bleep 135",
-        "am": "K. Pyatt N. Hollister A. Edmonds",
-        "pm": "K. Pyatt A. Edmonds"
+        "am": "N. Hollister A. Edmonds",
+        "pm": "A. Edmonds"
       }
     },
     "activities": {
