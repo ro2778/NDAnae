@@ -1,54 +1,54 @@
 {
   "available_consultants": {
-    "am": "—",
-    "pm": "N. Hollister"
+    "am": "N. Hollister",
+    "pm": "—"
   },
   "on_call": {
     "300": {
       "label": "Anaesthetics On Call",
       "bleep": "300",
-      "am": "R. Clarke",
-      "pm": "R. Clarke",
-      "eve": "D. Beard",
-      "night": "D. Beard"
+      "am": "D. Sanders",
+      "pm": "D. Sanders",
+      "eve": "D. Sanders",
+      "night": "D. Sanders"
     },
     "504": {
       "label": "ITU Resident",
       "bleep": "504",
       "am": {
-        "name": "C. Wright",
-        "grade": "CT2"
+        "name": "E. Hosker",
+        "grade": "CT Anaes"
       },
       "pm": {
-        "name": "C. Wright",
-        "grade": "CT2"
+        "name": "E. Hosker",
+        "grade": "CT Anaes"
       },
       "eve": {
-        "name": "C. Wright",
-        "grade": "CT2"
+        "name": "M. Cannings",
+        "grade": "ACCS Anaes"
       },
       "night": {
-        "name": "D.Siriwardana",
-        "grade": "Fellow"
+        "name": "T. Oelofse A. Khalid",
+        "grade": "ACCS Med"
       }
     },
     "508": {
       "label": "Emergency Rota",
       "bleep": "508",
       "am": {
-        "name": "B. Bartos",
+        "name": "R. O'Byrne",
         "role": "LD"
       },
       "pm": {
-        "name": "B. Bartos",
+        "name": "R. O'Byrne",
         "role": "LD"
       },
       "eve": {
-        "name": "B. Bartos",
+        "name": "R. O'Byrne",
         "role": "LD"
       },
       "night": {
-        "name": "M. Casemore",
+        "name": "M. Abouelsaad",
         "role": "N"
       }
     },
@@ -64,22 +64,22 @@
         "role": ""
       },
       "eve": {
-        "name": "T. Mitchell",
+        "name": "T. Johnson",
+        "grade": "ST4",
         "role": "LD"
       },
       "night": {
-        "name": "T. Western",
-        "grade": "Fellow",
+        "name": "T. Mitchell",
         "role": "N"
       }
     },
     "itu_consultant": {
       "label": "ITU Consultant On Call",
       "bleep": "505",
-      "am": "W. Gaunt ITU AMJ. Achenbach",
-      "pm": "J. Achenbach",
-      "eve": "J. Achenbach",
-      "night": "J. Achenbach"
+      "am": "W. Gaunt",
+      "pm": "N. Hollister",
+      "eve": "N. Hollister",
+      "night": "N. Hollister"
     }
   },
   "theatres": {
@@ -88,23 +88,23 @@
       "ext": "3140",
       "type": "Elective Ortho",
       "am": {
-        "list": "Sims / Ortho",
-        "primary": "M. Abouelsaad",
+        "list": "Roberton / Ortho",
+        "primary": "C. Cheesman",
         "support": [
           {
-            "name": "T. Hussain",
-            "grade": "ACCS Med"
+            "name": "C.Nuttall",
+            "grade": "CT1"
           }
         ],
         "cancelled": false
       },
       "pm": {
-        "list": "Sims / Ortho",
-        "primary": "M. Abouelsaad",
+        "list": "Roberton / Ortho",
+        "primary": "C. Cheesman",
         "support": [
           {
-            "name": "T. Hussain",
-            "grade": "ACCS Med"
+            "name": "C.Nuttall",
+            "grade": "CT1"
           }
         ],
         "cancelled": false
@@ -116,24 +116,14 @@
       "type": "Trauma",
       "am": {
         "list": "Trauma / Trauma",
-        "primary": "D. Beard",
-        "support": [
-          {
-            "name": "A. Edmonds",
-            "grade": "Fellow"
-          }
-        ],
+        "primary": "A. Walder",
+        "support": [],
         "cancelled": false
       },
       "pm": {
         "list": "Trauma / Trauma",
-        "primary": "D. Beard",
-        "support": [
-          {
-            "name": "A. Edmonds",
-            "grade": "Fellow"
-          }
-        ],
+        "primary": "A. Walder",
+        "support": [],
         "cancelled": false
       }
     },
@@ -143,22 +133,22 @@
       "type": "CEPOD",
       "am": {
         "list": "CEPOD / CEPOD",
-        "primary": "B. Bartos",
+        "primary": "R. O'Byrne",
         "support": [
           {
-            "name": "C.Nuttall",
-            "grade": "CT1"
+            "name": "A. Edmonds",
+            "grade": "Fellow"
           }
         ],
         "cancelled": false
       },
       "pm": {
         "list": "CEPOD / CEPOD",
-        "primary": "B. Bartos",
+        "primary": "R. O'Byrne",
         "support": [
           {
-            "name": "C.Nuttall",
-            "grade": "CT1"
+            "name": "A. Edmonds",
+            "grade": "Fellow"
           }
         ],
         "cancelled": false
@@ -169,25 +159,15 @@
       "ext": "3167",
       "type": "General/CEPOD",
       "am": {
-        "list": "Al-Abbasi / UGI",
-        "primary": "J. Preece",
-        "support": [
-          {
-            "name": "D. Green",
-            "grade": "FY2"
-          }
-        ],
+        "list": "Pansell / Colorectal",
+        "primary": "T. Johnson",
+        "support": [],
         "cancelled": false
       },
       "pm": {
-        "list": "Al-Abbasi / UGI",
-        "primary": "J. Preece",
-        "support": [
-          {
-            "name": "D. Green",
-            "grade": "FY2"
-          }
-        ],
+        "list": "Pansell / Colorectal",
+        "primary": "T. Johnson",
+        "support": [],
         "cancelled": false
       }
     },
@@ -196,21 +176,26 @@
       "ext": "3247",
       "type": "Day Case",
       "am": {
-        "list": "Dixit / Paeds Ophth",
-        "primary": "D. Sanders",
+        "list": "Parth Patel RA List / Comm Dental",
+        "primary": "K. Pyatt",
         "support": [
           {
-            "name": "I. Talbot",
-            "grade": "CT Anaes"
+            "name": "T. Hussain",
+            "grade": "ACCS Med"
           }
         ],
         "cancelled": false
       },
       "pm": {
-        "list": "Sleiwah - LA's only / Plastics",
-        "primary": "",
-        "support": [],
-        "cancelled": true
+        "list": "Parth Patel RA List / Comm Dental",
+        "primary": "K. Pyatt",
+        "support": [
+          {
+            "name": "T. Hussain",
+            "grade": "ACCS Med"
+          }
+        ],
+        "cancelled": false
       }
     },
     "th6": {
@@ -218,15 +203,25 @@
       "ext": "2488",
       "type": "Day Case",
       "am": {
-        "list": "Kale / Ortho",
-        "primary": "T. Cobby",
-        "support": [],
+        "list": "Jagodzinski / Parkes / Upper Limb Ortho",
+        "primary": "B. Vidanapathirana",
+        "support": [
+          {
+            "name": "M. Cannings",
+            "grade": "ACCS Anaes"
+          }
+        ],
         "cancelled": false
       },
       "pm": {
-        "list": "Kale / Ortho",
-        "primary": "K. Pyatt, T. Cobby",
-        "support": [],
+        "list": "Jagodzinski / Parkes / Upper Limb Ortho",
+        "primary": "B. Vidanapathirana",
+        "support": [
+          {
+            "name": "M. Cannings",
+            "grade": "ACCS Anaes"
+          }
+        ],
         "cancelled": false
       }
     },
@@ -235,18 +230,23 @@
       "ext": "3709",
       "type": "Gynae/Breast",
       "am": {
-        "list": "Eskandar / Gynae",
-        "primary": "T. Mitchell, Z. Ozfirat",
-        "support": [],
+        "list": "Conway / Breast",
+        "primary": "Z. Ungvari",
+        "support": [
+          {
+            "name": "D. Green",
+            "grade": "FY2"
+          }
+        ],
         "cancelled": false
       },
       "pm": {
-        "list": "Eskandar / Gynae",
-        "primary": "T. Mitchell",
+        "list": "Conway / Breast",
+        "primary": "Z. Ungvari",
         "support": [
           {
-            "name": "I. Talbot",
-            "grade": "CT Anaes"
+            "name": "D. Green",
+            "grade": "FY2"
           }
         ],
         "cancelled": false
@@ -291,8 +291,8 @@
       "ext": "5963",
       "type": "Endoscopy",
       "am": {
-        "list": "ACS Endoscopy / Endoscopy",
-        "primary": "K. Pyatt, N. Hollister",
+        "list": "",
+        "primary": "",
         "support": [],
         "cancelled": false
       },
@@ -310,39 +310,31 @@
     "day": [
       {
         "name": "Khafaja A IMT"
-      },
-      {
-        "name": "E. Hosker",
-        "grade": "CT Anaes"
-      },
-      {
-        "name": "A. Murphy",
-        "grade": "FY1"
       }
     ]
   },
   "support": {
     "esa135": {
       "label": "ESA Bleep 135",
-      "am": "K. Pyatt T. Mitchell A. Edmonds",
-      "pm": "D. Sanders K. Pyatt A. Edmonds"
+      "am": "N. Hollister A. Edmonds",
+      "pm": "A. Edmonds"
     }
   },
   "activities": {
     "picc": {
       "label": "PICC Lines",
-      "am": "S. Carter (Speciality)",
+      "am": "—",
       "pm": "—"
     },
     "preop": {
       "label": "Pre-op Clinic",
-      "am": "Hockridge J",
-      "pm": "Hockridge J"
+      "am": "C. Smith",
+      "pm": "C. Smith"
     },
     "obs_preop": {
       "label": "Obs Pre-op",
       "am": "—",
-      "pm": "—"
+      "pm": "C. Don"
     },
     "acute_pain": {
       "label": "Acute Pain",
@@ -351,26 +343,26 @@
     },
     "persistent_pain": {
       "label": "Persistent Pain",
-      "am": "—",
-      "pm": "—"
+      "am": "A. Bennett",
+      "pm": "A. Bennett, Kellermann (M CT1)"
     }
   },
-  "date": "2026-12-15",
-  "day": "Tue",
-  "scraped_at": "2026-12-15T20:48:15.284Z",
+  "date": "2026-12-16",
+  "day": "Wed",
+  "scraped_at": "2026-12-16T00:56:13.421Z",
   "tomorrow": {
     "available_consultants": {
-      "am": "N. Hollister",
+      "am": "—",
       "pm": "—"
     },
     "on_call": {
       "300": {
         "label": "Anaesthetics On Call",
         "bleep": "300",
-        "am": "D. Sanders",
-        "pm": "D. Sanders",
-        "eve": "D. Sanders",
-        "night": "D. Sanders"
+        "am": "J. Preece",
+        "pm": "J. Preece",
+        "eve": "J. Preece",
+        "night": "J. Preece"
       },
       "504": {
         "label": "ITU Resident",
@@ -437,9 +429,9 @@
         "label": "ITU Consultant On Call",
         "bleep": "505",
         "am": "W. Gaunt",
-        "pm": "N. Hollister",
-        "eve": "N. Hollister",
-        "night": "N. Hollister"
+        "pm": "B. Ittzes",
+        "eve": "B. Ittzes",
+        "night": "B. Ittzes"
       }
     },
     "theatres": {
@@ -448,23 +440,23 @@
         "ext": "3140",
         "type": "Elective Ortho",
         "am": {
-          "list": "Roberton / Ortho",
-          "primary": "C. Cheesman",
+          "list": "Keenan / Ortho",
+          "primary": "J. Achenbach",
           "support": [
             {
-              "name": "C.Nuttall",
-              "grade": "CT1"
+              "name": "M. Cannings",
+              "grade": "ACCS Anaes"
             }
           ],
           "cancelled": false
         },
         "pm": {
-          "list": "Roberton / Ortho",
-          "primary": "C. Cheesman",
+          "list": "Keenan / Ortho",
+          "primary": "J. Achenbach",
           "support": [
             {
-              "name": "C.Nuttall",
-              "grade": "CT1"
+              "name": "M. Cannings",
+              "grade": "ACCS Anaes"
             }
           ],
           "cancelled": false
@@ -477,13 +469,23 @@
         "am": {
           "list": "Trauma / Trauma",
           "primary": "A. Walder",
-          "support": [],
+          "support": [
+            {
+              "name": "F. Francis",
+              "grade": "ACCS Anaes"
+            }
+          ],
           "cancelled": false
         },
         "pm": {
           "list": "Trauma / Trauma",
           "primary": "A. Walder",
-          "support": [],
+          "support": [
+            {
+              "name": "F. Francis",
+              "grade": "ACCS Anaes"
+            }
+          ],
           "cancelled": false
         }
       },
@@ -496,8 +498,12 @@
           "primary": "R. O'Byrne",
           "support": [
             {
-              "name": "A. Edmonds",
+              "name": "E. Cope",
               "grade": "Fellow"
+            },
+            {
+              "name": "C.Nuttall",
+              "grade": "CT1"
             }
           ],
           "cancelled": false
@@ -507,8 +513,12 @@
           "primary": "R. O'Byrne",
           "support": [
             {
-              "name": "A. Edmonds",
+              "name": "E. Cope",
               "grade": "Fellow"
+            },
+            {
+              "name": "C.Nuttall",
+              "grade": "CT1"
             }
           ],
           "cancelled": false
@@ -519,14 +529,14 @@
         "ext": "3167",
         "type": "General/CEPOD",
         "am": {
-          "list": "Pansell / Colorectal",
-          "primary": "T. Johnson",
+          "list": "Beaton / Colorectal",
+          "primary": "T. Johnson, J. Da-Fonseca",
           "support": [],
           "cancelled": false
         },
         "pm": {
-          "list": "Pansell / Colorectal",
-          "primary": "T. Johnson",
+          "list": "Beaton / Colorectal",
+          "primary": "T. Johnson, J. Da-Fonseca",
           "support": [],
           "cancelled": false
         }
@@ -536,22 +546,22 @@
         "ext": "3247",
         "type": "Day Case",
         "am": {
-          "list": "Parth Patel RA List / Comm Dental",
-          "primary": "K. Pyatt",
+          "list": "Ong / Urology",
+          "primary": "B. Vidanapathirana",
           "support": [
             {
-              "name": "T. Hussain",
+              "name": "L. Flain",
               "grade": "ACCS Med"
             }
           ],
           "cancelled": false
         },
         "pm": {
-          "list": "Parth Patel RA List / Comm Dental",
-          "primary": "K. Pyatt",
+          "list": "Ong / Urology",
+          "primary": "B. Vidanapathirana",
           "support": [
             {
-              "name": "T. Hussain",
+              "name": "L. Flain",
               "grade": "ACCS Med"
             }
           ],
@@ -563,23 +573,22 @@
         "ext": "2488",
         "type": "Day Case",
         "am": {
-          "list": "Jagodzinski / Parkes / Upper Limb Ortho",
-          "primary": "B. Vidanapathirana",
-          "support": [
-            {
-              "name": "M. Cannings",
-              "grade": "ACCS Anaes"
-            }
-          ],
+          "list": "Honey / Comm Dental",
+          "primary": "Hockridge J",
+          "support": [],
           "cancelled": false
         },
         "pm": {
-          "list": "Jagodzinski / Parkes / Upper Limb Ortho",
-          "primary": "B. Vidanapathirana",
+          "list": "Wiggans / EGS",
+          "primary": "Hockridge J",
           "support": [
             {
-              "name": "M. Cannings",
-              "grade": "ACCS Anaes"
+              "name": "Kellermann",
+              "grade": "M CT1"
+            },
+            {
+              "name": "D. Green",
+              "grade": "FY2"
             }
           ],
           "cancelled": false
@@ -590,23 +599,23 @@
         "ext": "3709",
         "type": "Gynae/Breast",
         "am": {
-          "list": "Conway / Breast",
-          "primary": "Z. Ungvari",
+          "list": "Wiggans / EGS",
+          "primary": "B. Ittzes",
           "support": [
             {
-              "name": "D. Green",
-              "grade": "FY2"
+              "name": "T. Hussain",
+              "grade": "ACCS Med"
             }
           ],
           "cancelled": false
         },
         "pm": {
-          "list": "Conway / Breast",
-          "primary": "Z. Ungvari",
+          "list": "Nicholson / Gynae",
+          "primary": "B. Bartos",
           "support": [
             {
-              "name": "D. Green",
-              "grade": "FY2"
+              "name": "T. Hussain",
+              "grade": "ACCS Med"
             }
           ],
           "cancelled": false
@@ -634,9 +643,14 @@
         "ext": "",
         "type": "Eyes",
         "am": {
-          "list": "",
-          "primary": "",
-          "support": [],
+          "list": "Whittaker- Additional GA Eyes / Ophth GA",
+          "primary": "B. Bartos",
+          "support": [
+            {
+              "name": "D. Green",
+              "grade": "FY2"
+            }
+          ],
           "cancelled": false
         },
         "pm": {
@@ -669,15 +683,16 @@
       "ext": "2707",
       "day": [
         {
-          "name": "Khafaja A IMT"
+          "name": "A. Murphy",
+          "grade": "FY1"
         }
       ]
     },
     "support": {
       "esa135": {
         "label": "ESA Bleep 135",
-        "am": "N. Hollister A. Edmonds",
-        "pm": "A. Edmonds"
+        "am": "E. Cope",
+        "pm": "E. Cope"
       }
     },
     "activities": {
@@ -688,26 +703,26 @@
       },
       "preop": {
         "label": "Pre-op Clinic",
-        "am": "C. Smith",
-        "pm": "C. Smith"
+        "am": "R. Clarke",
+        "pm": "R. Clarke"
       },
       "obs_preop": {
         "label": "Obs Pre-op",
         "am": "—",
-        "pm": "C. Don"
+        "pm": "—"
       },
       "acute_pain": {
         "label": "Acute Pain",
-        "am": "—",
-        "pm": "—"
+        "am": "D. Beard, Kellermann (M CT1)",
+        "pm": "D. Beard"
       },
       "persistent_pain": {
         "label": "Persistent Pain",
         "am": "A. Bennett",
-        "pm": "A. Bennett, Kellermann (M CT1)"
+        "pm": "—"
       }
     },
-    "date": "2026-12-16",
-    "day": "Wed"
+    "date": "2026-12-17",
+    "day": "Thu"
   }
 }
