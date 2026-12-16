@@ -23,10 +23,6 @@
         "name": "E. Hosker",
         "grade": "CT Anaes"
       },
-      "eve": {
-        "name": "M. Cannings",
-        "grade": "ACCS Anaes"
-      },
       "night": {
         "name": "T. Oelofse A. Khalid",
         "grade": "ACCS Med"
@@ -205,23 +201,13 @@
       "am": {
         "list": "Jagodzinski / Parkes / Upper Limb Ortho",
         "primary": "B. Vidanapathirana",
-        "support": [
-          {
-            "name": "M. Cannings",
-            "grade": "ACCS Anaes"
-          }
-        ],
+        "support": [],
         "cancelled": false
       },
       "pm": {
         "list": "Jagodzinski / Parkes / Upper Limb Ortho",
         "primary": "B. Vidanapathirana",
-        "support": [
-          {
-            "name": "M. Cannings",
-            "grade": "ACCS Anaes"
-          }
-        ],
+        "support": [],
         "cancelled": false
       }
     },
@@ -349,7 +335,7 @@
   },
   "date": "2026-12-16",
   "day": "Wed",
-  "scraped_at": "2026-12-16T08:54:07.360Z",
+  "scraped_at": "2026-12-16T12:48:38.272Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
