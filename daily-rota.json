@@ -372,7 +372,7 @@
   },
   "date": "2026-12-17",
   "day": "Thu",
-  "scraped_at": "2026-12-17T11:27:37.775Z",
+  "scraped_at": "2026-12-17T13:57:22.490Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -475,7 +475,12 @@
         "pm": {
           "list": "Van Heerden / Kale / Ortho",
           "primary": "C. Don",
-          "support": [],
+          "support": [
+            {
+              "name": "E. Cope",
+              "grade": "Fellow"
+            }
+          ],
           "cancelled": false
         }
       },
@@ -600,7 +605,12 @@
         "pm": {
           "list": "Al-Abbasi / UGI",
           "primary": "E. Szelei",
-          "support": [],
+          "support": [
+            {
+              "name": "Y. Johnson",
+              "grade": "ACCS Anaes"
+            }
+          ],
           "cancelled": false
         }
       },
@@ -622,17 +632,8 @@
         "pm": {
           "list": "Eckford / Gynae",
           "primary": "",
-          "support": [
-            {
-              "name": "E. Cope",
-              "grade": "Fellow"
-            },
-            {
-              "name": "Y. Johnson",
-              "grade": "ACCS Anaes"
-            }
-          ],
-          "cancelled": false
+          "support": [],
+          "cancelled": true
         }
       },
       "th8": {
