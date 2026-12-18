@@ -358,7 +358,7 @@
   },
   "date": "2026-12-18",
   "day": "Fri",
-  "scraped_at": "2026-12-18T07:01:51.080Z",
+  "scraped_at": "2026-12-18T10:56:54.323Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -449,15 +449,15 @@
         "type": "Elective Ortho",
         "am": {
           "list": "Sims GLANSO / Ortho",
-          "primary": "M. Abouelsaad [Glanso]",
+          "primary": "",
           "support": [],
-          "cancelled": false
+          "cancelled": true
         },
         "pm": {
           "list": "Sims GLANSO / Ortho",
-          "primary": "M. Abouelsaad [Glanso]",
+          "primary": "",
           "support": [],
-          "cancelled": false
+          "cancelled": true
         }
       },
       "th2": {
