@@ -212,7 +212,7 @@
       },
       "pm": {
         "list": "Banks / Breast",
-        "primary": "N. Nath, Z. Ungvari",
+        "primary": "Z. Ungvari, N. Nath",
         "support": [],
         "cancelled": false
       }
@@ -318,7 +318,7 @@
   },
   "date": "2026-12-23",
   "day": "Wed",
-  "scraped_at": "2026-12-23T15:09:31.357Z",
+  "scraped_at": "2026-12-23T15:29:10.305Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
