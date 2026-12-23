@@ -71,7 +71,7 @@
     "itu_consultant": {
       "label": "ITU Consultant On Call",
       "bleep": "505",
-      "am": "S.Rowe ITU AMN. Hollister",
+      "am": "N. Hollister ITU AMS.Rowe",
       "pm": "S.Rowe ITU PMN. Hollister",
       "eve": "S.Rowe",
       "night": "S.Rowe"
@@ -285,8 +285,8 @@
   "support": {
     "esa135": {
       "label": "ESA Bleep 135",
-      "am": "D. Sanders M. Casemore",
-      "pm": "D. Sanders J. Powell M. Casemore N. Nath"
+      "am": "D. Sanders",
+      "pm": "D. Sanders J. Powell N. Nath"
     }
   },
   "activities": {
@@ -318,7 +318,7 @@
   },
   "date": "2026-12-23",
   "day": "Wed",
-  "scraped_at": "2026-12-23T07:43:56.651Z",
+  "scraped_at": "2026-12-23T11:59:39.334Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
