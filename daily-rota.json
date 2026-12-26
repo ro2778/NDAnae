@@ -7,10 +7,10 @@
     "300": {
       "label": "Anaesthetics On Call",
       "bleep": "300",
-      "am": "Z. Ungvari",
-      "pm": "Z. Ungvari",
-      "eve": "Z. Ungvari",
-      "night": "Z. Ungvari"
+      "am": "S. Hebard",
+      "pm": "S. Hebard",
+      "eve": "S. Hebard",
+      "night": "S. Hebard"
     },
     "504": {
       "label": "ITU Resident",
@@ -76,10 +76,10 @@
     "itu_consultant": {
       "label": "ITU Consultant On Call",
       "bleep": "505",
-      "am": "S.Rowe",
-      "pm": "S.Rowe",
-      "eve": "S.Rowe",
-      "night": "S.Rowe"
+      "am": "N. Hollister",
+      "pm": "N. Hollister",
+      "eve": "N. Hollister",
+      "night": "N. Hollister"
     }
   },
   "theatres": {
@@ -139,14 +139,14 @@
       "ext": "3167",
       "type": "General/CEPOD",
       "am": {
-        "list": "",
-        "primary": "",
+        "list": "CEPOD / CEPOD",
+        "primary": "K. Pyatt",
         "support": [],
         "cancelled": false
       },
       "pm": {
-        "list": "",
-        "primary": "",
+        "list": "CEPOD / CEPOD",
+        "primary": "K. Pyatt",
         "support": [],
         "cancelled": false
       }
@@ -269,33 +269,33 @@
   "activities": {
     "picc": {
       "label": "PICC Lines",
-      "am": "Christmas Day",
-      "pm": "Christmas Day"
+      "am": "—",
+      "pm": "—"
     },
     "preop": {
       "label": "Pre-op Clinic",
-      "am": "Christmas Day",
-      "pm": "Christmas Day"
+      "am": "—",
+      "pm": "—"
     },
     "obs_preop": {
       "label": "Obs Pre-op",
-      "am": "Christmas Day",
-      "pm": "Christmas Day"
+      "am": "—",
+      "pm": "—"
     },
     "acute_pain": {
       "label": "Acute Pain",
-      "am": "Christmas Day",
-      "pm": "Christmas Day"
+      "am": "—",
+      "pm": "—"
     },
     "persistent_pain": {
       "label": "Persistent Pain",
-      "am": "Christmas Day",
-      "pm": "Christmas Day"
+      "am": "—",
+      "pm": "—"
     }
   },
-  "date": "2026-12-25",
-  "day": "Fri",
-  "scraped_at": "2026-12-25T23:20:43.612Z",
+  "date": "2026-12-26",
+  "day": "Sat",
+  "scraped_at": "2026-12-26T07:42:18.519Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -305,10 +305,10 @@
       "300": {
         "label": "Anaesthetics On Call",
         "bleep": "300",
-        "am": "S. Hebard",
-        "pm": "S. Hebard",
-        "eve": "S. Hebard",
-        "night": "S. Hebard"
+        "am": "J. Preece",
+        "pm": "J. Preece",
+        "eve": "J. Preece",
+        "night": "J. Preece"
       },
       "504": {
         "label": "ITU Resident",
@@ -354,16 +354,16 @@
         "label": "Maternity Rota",
         "bleep": "822",
         "am": {
-          "name": "",
-          "role": ""
+          "name": "I. Talbot",
+          "role": "LD"
         },
         "pm": {
-          "name": "",
-          "role": ""
+          "name": "I. Talbot",
+          "role": "LD"
         },
         "eve": {
-          "name": "",
-          "role": ""
+          "name": "I. Talbot",
+          "role": "LD"
         },
         "night": {
           "name": "T. Johnson",
@@ -374,10 +374,10 @@
       "itu_consultant": {
         "label": "ITU Consultant On Call",
         "bleep": "505",
-        "am": "N. Hollister",
-        "pm": "N. Hollister",
-        "eve": "N. Hollister",
-        "night": "N. Hollister"
+        "am": "N. Love",
+        "pm": "N. Love",
+        "eve": "N. Love",
+        "night": "N. Love"
       }
     },
     "theatres": {
@@ -591,7 +591,7 @@
         "pm": "—"
       }
     },
-    "date": "2026-12-26",
-    "day": "Sat"
+    "date": "2026-12-27",
+    "day": "Sun"
   }
 }
