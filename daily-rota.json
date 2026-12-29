@@ -1,7 +1,7 @@
 {
   "available_consultants": {
-    "am": "—",
-    "pm": "—"
+    "am": "S. Charoumzadeh Dashti N. Hollister J. Powell",
+    "pm": "J. Powell S. Charoumzadeh Dashti"
   },
   "on_call": {
     "300": {
@@ -71,7 +71,8 @@
         "role": ""
       },
       "eve": {
-        "name": "M. Paul",
+        "name": "T. Western",
+        "grade": "Fellow",
         "role": "LD"
       },
       "night": {
@@ -95,15 +96,15 @@
       "type": "Elective Ortho",
       "am": {
         "list": "Baldwick / Upper Limb Ortho",
-        "primary": "S. Charoumzadeh Dashti",
+        "primary": "",
         "support": [],
-        "cancelled": false
+        "cancelled": true
       },
       "pm": {
         "list": "Baldwick / Upper Limb Ortho",
-        "primary": "S. Charoumzadeh Dashti",
+        "primary": "",
         "support": [],
-        "cancelled": false
+        "cancelled": true
       }
     },
     "th2": {
@@ -163,9 +164,9 @@
       "type": "Day Case",
       "am": {
         "list": "Dixit - adult list / Ophth",
-        "primary": "N. Hollister",
+        "primary": "",
         "support": [],
-        "cancelled": false
+        "cancelled": true
       },
       "pm": {
         "list": "Misra / Urology",
@@ -180,25 +181,15 @@
       "type": "Day Case",
       "am": {
         "list": "Kale / Ortho",
-        "primary": "J. Powell",
-        "support": [
-          {
-            "name": "L. Flain",
-            "grade": "ACCS Med"
-          }
-        ],
-        "cancelled": false
+        "primary": "",
+        "support": [],
+        "cancelled": true
       },
       "pm": {
         "list": "Kale / Ortho",
-        "primary": "J. Powell",
-        "support": [
-          {
-            "name": "L. Flain",
-            "grade": "ACCS Med"
-          }
-        ],
-        "cancelled": false
+        "primary": "",
+        "support": [],
+        "cancelled": true
       }
     },
     "th7": {
@@ -311,7 +302,7 @@
   },
   "date": "2026-12-29",
   "day": "Tue",
-  "scraped_at": "2026-12-29T08:45:01.713Z",
+  "scraped_at": "2026-12-29T13:18:46.394Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
@@ -403,13 +394,13 @@
         "ext": "3140",
         "type": "Elective Ortho",
         "am": {
-          "list": "Abed / Ortho",
+          "list": "Additional Trauma / Trauma",
           "primary": "K. Pyatt, J. Da-Fonseca",
           "support": [],
           "cancelled": false
         },
         "pm": {
-          "list": "Abed / Ortho",
+          "list": "Additional Trauma / Trauma",
           "primary": "K. Pyatt, J. Da-Fonseca",
           "support": [],
           "cancelled": false
