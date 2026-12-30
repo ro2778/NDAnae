@@ -77,7 +77,7 @@
     "itu_consultant": {
       "label": "ITU Consultant On Call",
       "bleep": "505",
-      "am": "N. Hollister ITU AMG. Moncaster",
+      "am": "G. Moncaster ITU AMN. Hollister",
       "pm": "T. Oelofse",
       "eve": "T. Oelofse",
       "night": "T. Oelofse"
@@ -90,13 +90,13 @@
       "type": "Elective Ortho",
       "am": {
         "list": "Additional Trauma / Trauma",
-        "primary": "K. Pyatt, J. Da-Fonseca",
+        "primary": "K. Pyatt",
         "support": [],
         "cancelled": false
       },
       "pm": {
         "list": "Additional Trauma / Trauma",
-        "primary": "K. Pyatt, J. Da-Fonseca",
+        "primary": "K. Pyatt",
         "support": [],
         "cancelled": false
       }
@@ -163,7 +163,7 @@
       "type": "Day Case",
       "am": {
         "list": "Knibb RA List / Comm Dental",
-        "primary": "B. Vidanapathirana",
+        "primary": "J. Da-Fonseca",
         "support": [
           {
             "name": "I. Talbot",
@@ -174,7 +174,7 @@
       },
       "pm": {
         "list": "Knibb RA List / Comm Dental",
-        "primary": "B. Vidanapathirana",
+        "primary": "J. Da-Fonseca",
         "support": [
           {
             "name": "I. Talbot",
@@ -321,7 +321,7 @@
   },
   "date": "2026-12-30",
   "day": "Wed",
-  "scraped_at": "2026-12-30T00:13:27.916Z",
+  "scraped_at": "2026-12-30T08:25:29.412Z",
   "tomorrow": {
     "available_consultants": {
       "am": "—",
